@@ -3,6 +3,8 @@ TEXTS = {
     "ru": {
         "welcome": "Здравствуйте! Я бот поддержки TexnoMarket.",
         "unknown": "Не понял запрос. Выберите пункт меню.",
+        "choose_lang": "Выберите язык / Tilni tanlang",
+        "lang_saved": "Язык сохранён: русский.",
         "btn_order": "Заказ",
         "btn_stock": "Наличие",
         "btn_return": "Возврат",
@@ -12,6 +14,8 @@ TEXTS = {
     "uz": {
         "welcome": "Assalomu alaykum! Men TexnoMarket yordamchi botiman.",
         "unknown": "So'rov tushunarsiz. Menyudan tanlang.",
+        "choose_lang": "Tilni tanlang / Выберите язык",
+        "lang_saved": "Til saqlandi: o'zbekcha.",
         "btn_order": "Buyurtma",
         "btn_stock": "Mavjudlik",
         "btn_return": "Qaytarish",
